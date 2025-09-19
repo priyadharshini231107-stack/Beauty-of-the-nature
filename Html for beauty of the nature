@@ -1,0 +1,22 @@
+Here's a simple HTML code for showcasing the beauty of nature:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Beauty of Nature</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The Beauty of Nature</h1>
+    </header>
+    <main>
+        <section class="nature-section">
+            <h2>Nature's Wonders</h2>
+            <img src="https:                                                          
+            <p>Nature is full of wonders that inspire and awe us. From the majestic mountains to the serene oceans, nature'"https:                                                          
+            <p>Nature is full of wonders that inspire and awe us. From the majestic mountains to the serene oceans, nature's beauty is a treasure to behold.</p>
+        </section>
+        <section class=""nature-section">
+            <h2>Mountains</h
